@@ -2,7 +2,7 @@
 
 An interactive dashboard on public UN INFO data for the United Nations Sustainable Development Cooperation Framework in Mozambique. It compares what the UN country team planned, funded and spent with the results data reported against the framework's indicators.
 
-**Live page:** https://[USERNAME].github.io/[REPO]/
+**Live page:** https://witelson.github.io/dco/
 
 This is an independent analysis of public data. It is not an official United Nations product.
 
@@ -39,4 +39,4 @@ The page is plain HTML and JavaScript using [d3](https://d3js.org). It reads the
 
 ## Author
 
-[AUTHOR NAME]. Built with d3.js and AI-assisted coding; all analysis checked by the author.
+Built with d3.js and AI-assisted coding; all analysis checked by the author.
